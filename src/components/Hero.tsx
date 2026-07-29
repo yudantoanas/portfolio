@@ -68,6 +68,12 @@ export const Hero: React.FC = () => {
               </a>
               <br />
               &nbsp;&nbsp;<span className={styles.keyword}>fun</span>{" "}
+              <span className={styles.function}>viewArticles</span>() ={" "}
+              <a href="#articles" className={styles.codeBtnPrimary}>
+                Articles.show()
+              </a>
+              <br />
+              &nbsp;&nbsp;<span className={styles.keyword}>fun</span>{" "}
               <span className={styles.function}>viewResume</span>() ={" "}
               <a
                 href="https://drive.google.com/file/d/1y4FfFELgOOVc_CLOoSSGp7sT3wYkOi5w/view?usp=drive_link"
